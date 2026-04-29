@@ -13,6 +13,7 @@ See also the [table of all warnings](https://github.com/vadz/gcc-warnings-tools/
 |`abi=`|5.1
 |`address`|
 |`aggregate-return`|
+|`alloc-size`|14.1
 |`alloc-size-larger-than=`|7.1
 |`alloc-zero`|7.1
 |`alloca`|7.1
@@ -36,12 +37,15 @@ See also the [table of all warnings](https://github.com/vadz/gcc-warnings-tools/
 |`conversion`|
 |`ctad-maybe-unsupported`|11.1
 |`ctor-dtor-privacy`|
+|`dangling-reference`|13.1
 |`date-time`|4.9
 |`delete-non-virtual-dtor`|4.7
 |`deprecated-copy`|9.1
 |`deprecated-copy-dtor`|9.1
 |`deprecated-enum-enum-conversion`|11.1
 |`deprecated-enum-float-conversion`|11.1
+|`deprecated-literal-operator`|15.1
+|`deprecated-variadic-comma-omission`|15.1
 |`disabled-optimization`|
 |`double-promotion`|
 |`duplicated-branches`|7.1
@@ -50,6 +54,7 @@ See also the [table of all warnings](https://github.com/vadz/gcc-warnings-tools/
 |`endif-labels`|
 |`enum-compare`|
 |`extra-semi`|8.1
+|`flex-array-member-not-at-end`|14.1
 |`float-equal`|
 |`format`|
 |`format-contains-nul`|
@@ -64,9 +69,11 @@ See also the [table of all warnings](https://github.com/vadz/gcc-warnings-tools/
 |`infinite-recursion`|12.1
 |`init-self`|
 |`inline`|
+|`invalid-constexpr`|13.1
 |`invalid-imported-macros`|11.1
 |`invalid-pch`|
 |`larger-than=`|
+|`leading-whitespace=`|15.1
 |`literal-suffix`|4.8
 |`logical-op`|6.1
 |`long-long`|
@@ -88,6 +95,7 @@ See also the [table of all warnings](https://github.com/vadz/gcc-warnings-tools/
 |`non-virtual-dtor`|
 |`nonnull`|4.7
 |`normalized=`|
+|`nrvo`|14.2
 |`null-dereference`|6.1
 |`old-style-cast`|
 |`openacc-parallelism`|12.1
@@ -106,6 +114,7 @@ See also the [table of all warnings](https://github.com/vadz/gcc-warnings-tools/
 |`reorder`|
 |`restrict`|7.1
 |`return-type`|
+|`self-move`|13.1
 |`sequence-point`|
 |`shadow`|
 |`shift-negative-value`|6.1
@@ -117,6 +126,7 @@ See also the [table of all warnings](https://github.com/vadz/gcc-warnings-tools/
 |`stack-usage=`|4.7
 |`strict-aliasing`|
 |`strict-aliasing=`|
+|`strict-flex-arrays`|13.1
 |`strict-null-sentinel`|
 |`strict-overflow`|
 |`strict-overflow=`|
@@ -137,7 +147,9 @@ See also the [table of all warnings](https://github.com/vadz/gcc-warnings-tools/
 |`switch-enum`|
 |`synth`|
 |`system-headers`|
+|`template-id-cdtor`|14.1
 |`templates`|6.1
+|`trailing-whitespace=`|15.1
 |`trampolines`|
 |`trigraphs`|
 |`trivial-auto-var-init`|12.1
