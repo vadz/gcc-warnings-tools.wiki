@@ -22,6 +22,7 @@ See also the [table of all warnings](https://github.com/vadz/gcc-warnings-tools/
 |`array-bounds`|
 |`array-compare`|12.1
 |`attributes=`|12.1
+|`auto-profile`|16.1
 |`bidi-chars=`|12.1
 |`builtin-macro-redefined`|
 |`cast-align`|
@@ -72,6 +73,7 @@ See also the [table of all warnings](https://github.com/vadz/gcc-warnings-tools/
 |`invalid-constexpr`|13.1
 |`invalid-imported-macros`|11.1
 |`invalid-pch`|
+|`keyword-macro`|16.1
 |`larger-than=`|
 |`leading-whitespace=`|15.1
 |`literal-suffix`|4.8

@@ -8,6 +8,7 @@ See also the table showing only the [warnings not enabled](gcc-warnings) by defa
 
 | Warning | Version | Enabled by |
 |---------|:-------:|:----------:|
+|`abbreviated-auto-in-template-arg`|16.1|default
 |`abi`|
 |`abi-tag`|4.8
 |`abi=`|5.1
@@ -32,6 +33,7 @@ See also the table showing only the [warnings not enabled](gcc-warnings) by defa
 |`attribute-warning`|9.1|default
 |`attributes`||default
 |`attributes=`|12.1
+|`auto-profile`|16.1
 |`bidi-chars=`|12.1
 |`bool-compare`|5.1|all
 |`bool-operation`|7.1|all
@@ -78,6 +80,7 @@ See also the table showing only the [warnings not enabled](gcc-warnings) by defa
 |`deprecated-enum-enum-conversion`|11.1
 |`deprecated-enum-float-conversion`|11.1
 |`deprecated-literal-operator`|15.1
+|`deprecated-openmp`|16.1|default
 |`deprecated-variadic-comma-omission`|15.1
 |`disabled-optimization`|
 |`div-by-zero`||default
@@ -91,6 +94,8 @@ See also the table showing only the [warnings not enabled](gcc-warnings) by defa
 |`enum-conversion`|11.1|extra
 |`exceptions`|11.1|default
 |`expansion-to-defined`|7.1|extra || pedantic
+|`expose-global-module-tu-local`|16.1|default
+|`external-tu-local`|16.1|default
 |`extra`||extra
 |`extra-semi`|8.1
 |`flex-array-member-not-at-end`|14.1
@@ -132,6 +137,7 @@ See also the table showing only the [warnings not enabled](gcc-warnings) by defa
 |`invalid-memory-model`|4.7|default
 |`invalid-offsetof`||default
 |`invalid-pch`|
+|`keyword-macro`|16.1
 |`larger-than=`|
 |`leading-whitespace=`|15.1
 |`literal-suffix`|4.8|default
@@ -167,6 +173,7 @@ See also the table showing only the [warnings not enabled](gcc-warnings) by defa
 |`narrowing`|4.7|all
 |`noexcept`|
 |`noexcept-type`|7.1
+|`non-c-typedef-for-linkage`|16.1|default
 |`non-template-friend`||default
 |`non-virtual-dtor`|
 |`nonnull`|4.7|format= all
@@ -210,6 +217,7 @@ See also the table showing only the [warnings not enabled](gcc-warnings) by defa
 |`scalar-storage-order`|6.1|default
 |`self-move`|13.1
 |`sequence-point`||all
+|`sfinae-incomplete=`|16.1|default
 |`shadow`|
 |`shadow=compatible-local`|7.1|shadow=local
 |`shadow=local`|7.1|shadow
@@ -276,7 +284,9 @@ See also the table showing only the [warnings not enabled](gcc-warnings) by defa
 |`unsafe-loop-optimizations`|
 |`unused`||all
 |`unused-but-set-parameter`||unused && extra
+|`unused-but-set-parameter=`|16.1|unused && extra
 |`unused-but-set-variable`||unused
+|`unused-but-set-variable=`|16.1|unused
 |`unused-const-variable=`|6.1|unused-variable
 |`unused-function`||unused
 |`unused-label`||unused
